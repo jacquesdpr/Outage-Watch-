@@ -12,9 +12,9 @@
       },
       "water": {
         "status": "clear",
-        "statusText": "No water outage reported in Brackenfell",
+        "statusText": "No water outage reported in Brackenfell Report it",
         "note": "",
-        "checked": "2027-01-01 23:46",
+        "checked": "2027-01-02 04:46",
         "link": "https://www.ourpower.co.za/water-outages/cape-town/brackenfell"
       }
     },
@@ -31,9 +31,9 @@
       },
       "water": {
         "status": "clear",
-        "statusText": "No water outage reported in Burgundy Estate",
+        "statusText": "No water outage reported in Burgundy Estate Report it",
         "note": "",
-        "checked": "2027-01-01 23:46",
+        "checked": "2027-01-02 01:16",
         "link": "https://www.ourpower.co.za/water-outages/cape-town/burgundy-estate"
       }
     },
@@ -50,9 +50,9 @@
       },
       "water": {
         "status": "clear",
-        "statusText": "No water outage reported in Century City",
+        "statusText": "No water outage reported in Century City Report it",
         "note": "",
-        "checked": "2027-01-01 23:46",
+        "checked": "2027-01-02 04:46",
         "link": "https://www.ourpower.co.za/water-outages/cape-town/century-city"
       }
     },
@@ -68,9 +68,9 @@
       },
       "water": {
         "status": "clear",
-        "statusText": "No water outage reported in Durbanville",
+        "statusText": "No water outage reported in Durbanville Report it",
         "note": "",
-        "checked": "2027-01-01 23:46",
+        "checked": "2027-01-02 04:46",
         "link": "https://www.ourpower.co.za/water-outages/cape-town/durbanville"
       }
     },
@@ -86,9 +86,9 @@
       },
       "water": {
         "status": "clear",
-        "statusText": "No water outage reported in Helderberg",
+        "statusText": "No water outage reported in Helderberg Report it",
         "note": "",
-        "checked": "2027-01-01 23:46",
+        "checked": "2027-01-02 01:16",
         "link": "https://www.ourpower.co.za/water-outages/cape-town/helderberg"
       }
     },
@@ -106,9 +106,9 @@
       },
       "water": {
         "status": "clear",
-        "statusText": "No water outage reported in Macassar",
+        "statusText": "No water outage reported in Macassar Report it",
         "note": "",
-        "checked": "2027-01-01 23:46",
+        "checked": "2027-01-02 01:16",
         "link": "https://www.ourpower.co.za/water-outages/cape-town/macassar"
       }
     }
